@@ -54,7 +54,7 @@ Nota: Se compilo esta version con ayuda de opencode-termux 2.x por falta de lanz
 
 ## Qué incluye
 
-- La interfaz completa de OpenCode 2.3.2, funcional en la terminal.
+- La interfaz completa de OpenCode 2.5.0, funcional en la terminal.
 - Un ejecutable único: no requiere instalar bibliotecas aparte.
 - Funcionamiento nativo en Android: sin glibc, sin emulación y sin NDK al
   instalar.
