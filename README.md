@@ -16,7 +16,7 @@ Nota: Se compilo esta version con ayuda de opencode-termux 2.x por falta de lanz
 |---|---|
 | Versión | OpenCode **2.5.0** |
 | Línea | Nativa (Android / Bionic) |
-| Interfaz | OpenTUI **0.8.4** |
+| Interfaz | OpenTUI **0.9.13** |
 | Arquitectura | ARM64 (aarch64) |
 | Requisitos | Android 9 o superior + Termux |
 | Instalador | ~61 MB |
